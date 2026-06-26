@@ -1,0 +1,10 @@
+# Protocolo escolhido neste trabalho
+mcp>=1.0.0
+
+# Protocolos alternativos avaliados (comparação)
+paho-mqtt>=1.6.1
+requests>=2.31.0
+aiocoap>=0.4.7
+
+# Utilitários
+anyio>=4.0.0
